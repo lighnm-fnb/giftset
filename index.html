@@ -96,7 +96,7 @@
   /* 3) 숙성 */
   .aging{padding:0 0 54px}
   .aging img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 80%}
-  .aging .txt{padding:30px 22px 0;text-align:center}
+  .aging .txt{padding:60px 22px 0;text-align:center}
   .aging .close{width:calc(100% - 44px);margin:30px auto 0;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 
   /* 4) 바로가기 */
@@ -361,7 +361,7 @@
     <a class="s-tel" href="tel:02-3409-2943">전화 문의</a>
   </div>
 
-<script src="config.js?v=3"></script>
+<script src="config.js?v=4"></script>
 <script>
   // 구매 주소는 config.js 에서만 고칩니다.
   document.querySelectorAll('[data-buy]').forEach(a => {
@@ -378,11 +378,30 @@
   };
   addEventListener('scroll', () => requestAnimationFrame(onScroll), { passive: true });
 </script>
+<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous"></script>
 <script>
-  // 카카오톡 공유: 휴대폰 공유 창(카카오톡 선택)으로 주소를 보냅니다.
-  // 카톡 미리보기는 위 og 태그(제목·설명·og2.jpg)로 만들어지고, 카카오 앱 이름이 붙지 않습니다.
+  // 카카오톡 공유: 초대장과 같은 카드(사진 · 제목 · 버튼). 카드 맨 아래 이름은 config.js 의 KAKAO_KEY 앱 이름.
+  // 키가 없으면 휴대폰 기본 공유(링크 미리보기)로 보냅니다. 아회정 앱 키는 쓰지 않습니다.
   const PAGE_URL = 'https://lighnm-fnb.github.io/giftset/';
+  const CARD_URL = PAGE_URL + '?src=kakao';
+  const KEY = (typeof KAKAO_KEY !== 'undefined') ? KAKAO_KEY : '';
+  if (KEY && window.Kakao && !Kakao.isInitialized()) Kakao.init(KEY);
   document.getElementById('kakaoShare').addEventListener('click', async () => {
+    if (KEY && window.Kakao) {
+      const buttons = [{ title: '선물세트 보기', link: { mobileWebUrl: CARD_URL, webUrl: CARD_URL } }];
+      if (BUY_URL) buttons.push({ title: '구매하기', link: { mobileWebUrl: BUY_URL, webUrl: BUY_URL } });
+      Kakao.Share.sendDefault({
+        objectType: 'feed',
+        content: {
+          title: '2027 엘아이지홈앤밀 한우 선물세트',
+          description: '귀한 마음, 귀한 한우로. 한와담 · 우다움 선물세트 5종',
+          imageUrl: PAGE_URL + 'img/og2.jpg', imageWidth: 1200, imageHeight: 756,
+          link: { mobileWebUrl: CARD_URL, webUrl: CARD_URL },
+        },
+        buttons,
+      });
+      return;
+    }
     const data = { title: '2027 엘아이지홈앤밀 한우 선물세트 | 한와담 · 우다움', url: PAGE_URL };
     if (navigator.share) { try { await navigator.share(data); } catch (e) {} return; }
     try { await navigator.clipboard.writeText(PAGE_URL); } catch (e) {}
