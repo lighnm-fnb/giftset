@@ -361,7 +361,7 @@
     <a class="s-tel" href="tel:02-3409-2943">전화 문의</a>
   </div>
 
-<script src="config.js?v=4"></script>
+<script src="config.js?v=5"></script>
 <script>
   // 구매 주소는 config.js 에서만 고칩니다.
   document.querySelectorAll('[data-buy]').forEach(a => {
@@ -389,7 +389,7 @@
   document.getElementById('kakaoShare').addEventListener('click', async () => {
     if (KEY && window.Kakao) {
       const buttons = [{ title: '선물세트 보기', link: { mobileWebUrl: CARD_URL, webUrl: CARD_URL } }];
-      if (BUY_URL) buttons.push({ title: '구매하기', link: { mobileWebUrl: BUY_URL, webUrl: BUY_URL } });
+      if (BUY_URL) buttons.push({ title: '구매하기', link: { mobileWebUrl: PAGE_URL + 'buy.html', webUrl: PAGE_URL + 'buy.html' } }); // 카카오는 등록 도메인 링크만 열어 줌 → buy.html 이 스토어로 넘김
       Kakao.Share.sendDefault({
         objectType: 'feed',
         content: {
