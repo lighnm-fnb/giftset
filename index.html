@@ -72,12 +72,9 @@
   /* 1) 표지 */
   .hero{position:relative;background:var(--beige);overflow:hidden}
   .hero img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:68% 60%}
-  .hero .cap{position:absolute;left:0;right:0;top:0;text-align:center;color:#fff;padding:44px 20px 0}
-  .hero .logos{display:flex;justify-content:center;align-items:center;gap:16px;margin-bottom:20px}
-  .hero .logos img{height:60px;width:auto}
-  .hero .logos span{width:1px;height:42px;background:rgba(255,255,255,.75)}
-  .hero .en{font-size:12px;letter-spacing:.12em;margin:0}
-  .hero h1{font-size:23px;margin:4px 0 0;font-weight:400}
+  .hero .cap{position:absolute;left:0;right:0;top:0;text-align:center;color:#fff;padding:52px 20px 0}
+  .hero .en{font-size:12px;letter-spacing:.14em;margin:14px 0 0}
+  .hero h1{font-size:34px;line-height:1.35;margin:0;font-weight:400}
   .summary{background:var(--deep);color:#EDE4DA;text-align:center;font-size:13px;padding:13px 16px}
   .summary b{color:#fff;font-weight:600}
 
@@ -91,8 +88,8 @@
 
   /* 2) 인사말 (리플릿 안쪽 첫 면) */
   .intro{padding:0;background:var(--wall);position:relative}
-  .intro img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:80% 50%}
-  .intro .txt{padding:48px 24px 30px;color:#fff}
+  .intro img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:100% 50%}
+  .intro .txt{padding:52px 24px 34px;color:#fff;text-align:center}
   .intro h2{color:#fff;font-size:26px;margin-bottom:12px}
   .intro .lead{color:rgba(255,255,255,.92);font-size:14px;line-height:1.85}
 
@@ -100,17 +97,18 @@
   .aging{padding:0 0 54px}
   .aging img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 80%}
   .aging .txt{padding:30px 22px 0;text-align:center}
+  .aging .close{width:calc(100% - 44px);margin:30px auto 0;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 
   /* 4) 바로가기 */
-  .tabs{position:sticky;top:0;z-index:5;background:rgba(244,241,236,.96);backdrop-filter:blur(6px);
-        border-bottom:1px solid var(--line);display:flex}
-  .tabs a{flex:1;text-align:center;padding:14px 0;text-decoration:none;font-size:15px;color:var(--mute)}
-  .tabs a.on{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--ink)}
+  .tabs{position:sticky;top:0;z-index:5;background:var(--deep);display:flex}
+  .tabs a{flex:1;text-align:center;padding:15px 0;text-decoration:none;font-size:15px;color:rgba(255,255,255,.6);
+          font-family:'Gowun Batang',serif;letter-spacing:.04em}
+  .tabs a.on{color:#fff;font-weight:700;box-shadow:inset 0 -3px 0 var(--beige)}
 
   /* 5) 브랜드 · 세트 */
-  .brand{padding-top:48px}
-  .brand .head{display:flex;gap:16px;align-items:flex-start;margin-bottom:26px}
-  .brand .head img{height:64px;width:auto;flex:0 0 auto}
+  .brand{padding-top:56px}
+  .brand .head{text-align:center;margin-bottom:30px}
+  .brand .head img{height:64px;width:auto;margin:0 auto 14px}
   .brand .head h3{font-family:'Gowun Batang',serif;font-size:22px;font-weight:700;color:var(--text);margin:0 0 4px;line-height:1.4}
   .brand .head p{margin:0;color:var(--mute);font-size:13.5px}
   .brand .visual{border-radius:6px;overflow:hidden;margin-bottom:28px}
@@ -131,6 +129,7 @@
 
   /* 6) 한눈에 보기 */
   .glance{padding-top:10px}
+  .glance h2{text-align:center}
   .glance ul{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink)}
   .glance li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:13px 2px;border-bottom:1px solid var(--line);font-size:13px}
   .glance li b{font-family:'Gowun Batang',serif;font-size:15px;color:var(--ink)}
@@ -141,32 +140,34 @@
 
   /* 7) 포장 */
   .pkg{background:var(--card)}
+  .pkg h2{text-align:center}
   .pkg .trio{display:grid;gap:14px;margin-top:24px}
   .pkg .item{position:relative;border-radius:4px;overflow:hidden}
   .pkg .item img{width:100%;aspect-ratio:4/5;object-fit:cover}
   .pkg .item .t{position:absolute;left:20px;right:20px;top:22px}
-  .pkg .item h3{font-family:'Gowun Batang',serif;font-size:21px;font-weight:700;margin:0 0 8px;color:var(--text)}
-  .pkg .item p{margin:0;font-size:13px;line-height:1.75;color:var(--mute)}
+  .pkg .item h3{font-family:'Gowun Batang',serif;font-size:25px;font-weight:700;margin:0 0 10px;color:var(--text)}
+  .pkg .item p{margin:0;font-size:15.5px;line-height:1.75;color:var(--mute)}
   .pkg .item.dark h3{color:#fff}
   .pkg .item.dark p{color:rgba(255,255,255,.85)}
-  .pkg .row{margin-top:26px}
+  .pkg .row{margin-top:30px;text-align:center}
+  .note{text-align:center}
   .pkg .row h4{display:inline-block;font-size:13px;font-weight:500;border:1px solid var(--text);padding:1px 8px;margin:0 0 10px}
   .pkg .row img{width:100%}
   .pkg .row p{margin:4px 0 0;font-size:12.5px;color:var(--mute)}
 
   /* 8) 할인 · 배송 · 문의 (브로슈어 뒷면) */
-  .info{background:var(--beige);color:#fff}
+  .info{background:var(--beige);color:#fff;text-align:center}
   .info h2{color:#fff;font-size:19px;margin:0 0 10px}
   .info .blk+.blk{margin-top:36px}
   .info p{margin:0;font-size:14px;line-height:1.85}
   .info .bulk{background:var(--deep);border-radius:6px;padding:20px 22px}
   .info .bulk p{font-size:14.5px}
   .info .tel{display:block;font-size:24px;color:#fff;text-decoration:none;margin:2px 0 2px;letter-spacing:.02em}
-  .info .hm{margin-top:40px;font-size:13px;color:rgba(255,255,255,.88)}
-  .info .hm a{color:#fff}
+
   .kakao{display:none;width:100%;margin-top:26px;padding:13px;border:0;border-radius:4px;background:#FEE500;
          color:#191919;font-size:15px;font-family:inherit;cursor:pointer}
-  footer{background:var(--beige);color:rgba(255,255,255,.7);font-size:11px;text-align:center;padding:0 20px 110px}
+  footer{background:var(--beige);color:rgba(255,255,255,.75);font-size:11px;text-align:center;padding:10px 20px 110px}
+  footer a{display:block;color:#fff;font-size:14px;letter-spacing:.04em;text-decoration:none;margin-top:6px}
 
   /* 하단 고정 버튼 */
   .sticky{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:8px;max-width:var(--col);margin:0 auto;
@@ -199,12 +200,11 @@
     <header class="hero">
       <img src="img/cover.jpg" alt="한와담 · 우다움 한우 선물세트">
       <div class="cap">
-        <div class="logos"><img src="img/logo-hanwadam.png" alt="한와담"><span></span><img src="img/logo-woodaum.png" alt="우다움"></div>
+        <h1 class="serif">2027 엘아이지홈앤밀<br>한우 선물세트</h1>
         <p class="en">HANWADAM | WOODAUM GIFT SET</p>
-        <h1 class="serif">2027 엘아이지홈앤밀 한우 선물세트</h1>
       </div>
     </header>
-    <div class="summary">선물세트 <b>5종</b> · <b>25만 ~ 55만 원</b> · 10세트 이상 구매 시 할인</div>
+    <div class="summary">선물세트 <b>5종</b> · 10세트 이상 구매 시 할인</div>
 
     <!-- 2) 인사말 -->
     <section class="intro">
@@ -222,6 +222,7 @@
         <h2 class="serif">숙성으로 완성한<br>프리미엄 암소 한우</h2>
         <p class="lead">엄선된 암소 한우만을 골라 Wet Aging 기술로<br>시간을 들여 정성스레 숙성하였습니다.<br>암소 한우의 풍미를 느껴보세요.</p>
       </div>
+      <img class="close" src="img/aging-close.jpg" alt="숙성 한우 클로즈업" loading="lazy">
     </section>
 
     <!-- 4) 바로가기 -->
@@ -311,14 +312,14 @@
         <li><b>꽃등심 세트<em>한와담</em></b><span class="p">270,000원</span><span class="c">꽃등심 200g × 4pack (800g)</span></li>
         <li><b>등심 세트<em>한와담</em></b><span class="p">250,000원</span><span class="c">등심 200g × 4pack (800g)</span></li>
         <li><b>한우 모둠 세트<em>한와담</em></b><span class="p">260,000원</span><span class="c">꽃등심 · 안심 · 등심 · 양지 각 200g (800g)</span></li>
-        <li><b>한우 스페셜세트 A<em>우다움</em></b><span class="p">550,000원</span><span class="c">꽃등심 900g · 안심 + 등심 1.2kg · 양지 600g (2.7kg)</span></li>
+        <li><b>한우 스페셜세트 A<em>우다움</em></b><span class="p">550,000원</span><span class="c">꽃등심 900g · 안심 + 등심 1.2kg<br>양지 600g (2.7kg)</span></li>
         <li><b>한우 스페셜세트 B<em>우다움</em></b><span class="p">350,000원</span><span class="c">안심 + 등심 1.2kg · 양지 300g (1.5kg)</span></li>
       </ul>
     </section>
 
     <!-- 7) 포장 -->
     <section class="pkg">
-      <h2 class="serif">정성껏 담아 보내드립니다</h2>
+      <h2 class="serif">정성껏 담아 보내드립니다.</h2>
       <div class="trio">
         <div class="item dark"><img src="img/pkg-gift.jpg" alt="한와담 지함박스와 보자기 포장" loading="lazy">
           <div class="t"><h3>선물의 격</h3><p>상자 하나도 세심하게 골랐습니다.<br>손끝에 닿는 질감과 두 손에 드는<br>무게감까지 생각했습니다.</p></div></div>
@@ -340,17 +341,16 @@
       </div>
       <div class="blk">
         <h2 class="serif">배송 안내</h2>
-        <p>상품은 택배로 <b>월~목요일</b> 발송되며 2시간 내 배송이 가능한 수도권의 경우, 퀵으로도 배송이 가능하며 비용은 별도입니다.</p>
+        <p>상품은 택배로 <b>월~목요일</b> 발송되며<br>2시간 내 배송이 가능한 수도권의 경우,<br>퀵으로도 배송이 가능하며 비용은 별도입니다.</p>
       </div>
       <div class="blk">
         <h2 class="serif">구매 문의</h2>
         <a class="tel" href="tel:02-3409-2943">(02) 3409-2943</a>
         <p>운영 시간 월~금 9am~5pm<br>자세한 문의 사항은 전화로 문의 주시면 빠르게 도와드리겠습니다.</p>
       </div>
-      <p class="hm">04792 서울시 성동구 성수일로 12길 35, 5F<br><a href="https://www.lighnm.kr" target="_blank" rel="noopener">www.lighnm.kr</a></p>
       <button class="kakao" id="kakaoShare" type="button">카카오톡으로 선물세트 소개하기</button>
     </section>
-    <footer>LIG홈앤밀 · 한와담 · 우다움</footer>
+    <footer>LIG홈앤밀 · 한와담 · 우다움<a href="https://www.lighnm.kr" target="_blank" rel="noopener">www.lighnm.kr</a></footer>
   </main>
 
   <div class="sticky">
