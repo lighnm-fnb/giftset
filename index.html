@@ -12,9 +12,9 @@
 <meta property="og:site_name" content="LIG홈앤밀">
 <meta property="og:title" content="2027 엘아이지홈앤밀 한우 선물세트 | 한와담 · 우다움">
 <meta property="og:description" content="귀한 마음, 귀한 한우로. 한와담·우다움 한우 선물세트 5종">
-<meta property="og:image" content="https://lighnm-fnb.github.io/giftset/img/og.jpg">
+<meta property="og:image" content="https://lighnm-fnb.github.io/giftset/img/og2.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:height" content="756">
 <meta property="og:url" content="https://lighnm-fnb.github.io/giftset/">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -71,7 +71,7 @@
 
   /* 1) 표지 */
   .hero{position:relative;background:var(--beige);overflow:hidden}
-  .hero img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:68% 60%}
+  .hero img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:100% 60%}
   .hero .cap{position:absolute;left:0;right:0;top:0;text-align:center;color:#fff;padding:52px 20px 0}
   .hero .en{font-size:12px;letter-spacing:.14em;margin:14px 0 0}
   .hero h1{font-size:34px;line-height:1.35;margin:0;font-weight:400}
@@ -87,11 +87,11 @@
   .pill-row::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
 
   /* 2) 인사말 (리플릿 안쪽 첫 면) */
-  .intro{padding:0;background:var(--wall);position:relative}
-  .intro img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:100% 50%}
-  .intro .txt{padding:52px 24px 34px;color:#fff;text-align:center}
-  .intro h2{color:#fff;font-size:26px;margin-bottom:12px}
-  .intro .lead{color:rgba(255,255,255,.92);font-size:14px;line-height:1.85}
+  .intro{padding:0;background:#DCDAD6;position:relative}
+  .intro img{width:100%}
+  .intro .txt{position:absolute;left:0;right:0;top:0;padding:56px 24px 0;text-align:center}
+  .intro h2{color:var(--text);font-size:26px;margin-bottom:12px}
+  .intro .lead{color:#5E544C;font-size:14px;line-height:1.85}
 
   /* 3) 숙성 */
   .aging{padding:0 0 54px}
@@ -149,7 +149,8 @@
   .pkg .item p{margin:0;font-size:15.5px;line-height:1.75;color:var(--mute)}
   .pkg .item.dark h3{color:#fff}
   .pkg .item.dark p{color:rgba(255,255,255,.85)}
-  .pkg .row{margin-top:30px;text-align:center}
+  .pkg .row{margin-top:64px;text-align:center}
+  .pkg .row+.row{margin-top:52px}
   .note{text-align:center}
   .pkg .row h4{display:inline-block;font-size:13px;font-weight:500;border:1px solid var(--text);padding:1px 8px;margin:0 0 10px}
   .pkg .row img{width:100%}
@@ -164,7 +165,8 @@
   .info .bulk p{font-size:14.5px}
   .info .tel{display:block;font-size:24px;color:#fff;text-decoration:none;margin:2px 0 2px;letter-spacing:.02em}
 
-  .kakao{display:none;width:100%;margin-top:26px;padding:13px;border:0;border-radius:4px;background:#FEE500;
+  .copied{font-size:13px;margin:10px 0 0}
+  .kakao{display:block;width:100%;margin-top:26px;padding:13px;border:0;border-radius:4px;background:#FEE500;
          color:#191919;font-size:15px;font-family:inherit;cursor:pointer}
   footer{background:var(--beige);color:rgba(255,255,255,.75);font-size:11px;text-align:center;padding:10px 20px 110px}
   footer a{display:block;color:#fff;font-size:14px;letter-spacing:.04em;text-decoration:none;margin-top:6px}
@@ -212,7 +214,7 @@
         <h2 class="serif">귀한 마음,<br>귀한 한우로</h2>
         <p class="lead">고마운 마음, 고급 한우로 전하세요.<br>프리미엄 한우 다이닝 한와담과 우다움이<br>정성껏 준비한 프리미엄 한우 선물세트입니다.</p>
       </div>
-      <img src="img/intro.jpg" alt="한와담 선물세트 패키지" loading="lazy">
+      <img src="img/intro-tall.jpg" alt="한와담 선물세트 패키지" loading="lazy">
     </section>
 
     <!-- 3) 숙성 -->
@@ -237,7 +239,7 @@
       <div class="head">
         <img src="img/logo-hanwadam-dark.png" alt="한와담">
         <div><h3>한우와 와인, 그리고 담소</h3>
-          <p>맛있는 한우를 한 점씩 구워 나누고, 잔을 기울이며 이야기를 나누는 곳. 소중한 분의 식탁에서도 한와담의 즐거운 식사가 이어지기를 바랍니다.</p></div>
+          <p>맛있는 한우를 한 점씩 구워 나누고,<br>잔을 기울이며 이야기를 나누는 곳. 소중한 분의<br>식탁에서도 한와담의 즐거운 식사가 이어지기를 바랍니다.</p></div>
       </div>
       <div class="cards">
         <article class="card">
@@ -326,7 +328,7 @@
         <div class="item"><img src="img/pkg-wrap.jpg" alt="보냉백과 보자기 포장" loading="lazy">
           <div class="t"><h3>마지막 손길까지</h3><p>매듭 하나까지 반듯하게.<br>전하는 분의 마음까지 가지런히 모아<br>정성스럽게 쌌습니다.</p></div></div>
         <div class="item"><img src="img/pkg-cut.jpg" alt="한와담 개별 포장" loading="lazy">
-          <div class="t"><h3>한눈에 보이는 결</h3><p>전문 육부팀이 부위의 특성에 맞춰<br>정갈하게 손질해 담았습니다.<br>포장 너머로 선명한 빛깔과<br>섬세한 마블링이 드러납니다.</p></div></div>
+          <div class="t"><h3>한눈에 보이는 결</h3><p>전문 육부팀이 부위의 특성에 맞춰<br>정갈하게 손질해 담았습니다.<br>선명한 빛깔과 섬세한 마블링이 드러납니다.</p></div></div>
       </div>
       <div class="row"><h4>한와담 구성</h4><img src="img/pack-hanwadam.jpg" alt="한와담 구성: 고급 보냉백, 고급 지함박스, 아이스팩" loading="lazy"><p>고급 보냉백 · 고급 지함박스 · 아이스팩</p></div>
       <div class="row"><h4>우다움 구성</h4><img src="img/pack-woodaum.jpg" alt="우다움 구성: 고급 보냉백, 고급 보냉박스, 아이스팩" loading="lazy"><p>고급 보냉백 · 고급 보냉박스 · 아이스팩</p></div>
@@ -349,6 +351,7 @@
         <p>운영 시간 월~금 9am~5pm<br>자세한 문의 사항은 전화로 문의 주시면 빠르게 도와드리겠습니다.</p>
       </div>
       <button class="kakao" id="kakaoShare" type="button">카카오톡으로 선물세트 소개하기</button>
+      <p class="copied" id="copied" hidden>주소를 복사했습니다. 카카오톡 대화창에 붙여 넣어 주세요.</p>
     </section>
     <footer>LIG홈앤밀 · 한와담 · 우다움<a href="https://www.lighnm.kr" target="_blank" rel="noopener">www.lighnm.kr</a></footer>
   </main>
@@ -358,7 +361,7 @@
     <a class="s-tel" href="tel:02-3409-2943">전화 문의</a>
   </div>
 
-<script src="config.js?v=2"></script>
+<script src="config.js?v=3"></script>
 <script>
   // 구매 주소는 config.js 에서만 고칩니다.
   document.querySelectorAll('[data-buy]').forEach(a => {
@@ -375,30 +378,16 @@
   };
   addEventListener('scroll', () => requestAnimationFrame(onScroll), { passive: true });
 </script>
-<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous"></script>
 <script>
-  const KAKAO_JS_KEY = (typeof KAKAO_KEY !== 'undefined' && KAKAO_KEY) || 'ec6ee90753f4daef06ccb58f2ca9b9fa';
+  // 카카오톡 공유: 휴대폰 공유 창(카카오톡 선택)으로 주소를 보냅니다.
+  // 카톡 미리보기는 위 og 태그(제목·설명·og2.jpg)로 만들어지고, 카카오 앱 이름이 붙지 않습니다.
   const PAGE_URL = 'https://lighnm-fnb.github.io/giftset/';
-  const CARD_URL = PAGE_URL + '?src=kakao';
-  if (KAKAO_JS_KEY && window.Kakao) {
-    if (!Kakao.isInitialized()) Kakao.init(KAKAO_JS_KEY);
-    const btn = document.getElementById('kakaoShare');
-    btn.style.display = 'block';
-    btn.addEventListener('click', () => {
-      const buttons = [{ title: '상세보기', link: { mobileWebUrl: CARD_URL, webUrl: CARD_URL } }];
-      if (BUY_URL) buttons.push({ title: '구매하기', link: { mobileWebUrl: PAGE_URL + 'buy.html', webUrl: PAGE_URL + 'buy.html' } });
-      Kakao.Share.sendDefault({
-        objectType: 'feed',
-        content: {
-          title: '2027 엘아이지홈앤밀 한우 선물세트 | 한와담 · 우다움',
-          description: '귀한 마음, 귀한 한우로. 선물세트 5종 · 25만~55만 원',
-          imageUrl: PAGE_URL + 'img/og.jpg', imageWidth: 1200, imageHeight: 630,
-          link: { mobileWebUrl: CARD_URL, webUrl: CARD_URL },
-        },
-        buttons,
-      });
-    });
-  }
+  document.getElementById('kakaoShare').addEventListener('click', async () => {
+    const data = { title: '2027 엘아이지홈앤밀 한우 선물세트 | 한와담 · 우다움', url: PAGE_URL };
+    if (navigator.share) { try { await navigator.share(data); } catch (e) {} return; }
+    try { await navigator.clipboard.writeText(PAGE_URL); } catch (e) {}
+    document.getElementById('copied').hidden = false;
+  });
 </script>
 </body>
 </html>
