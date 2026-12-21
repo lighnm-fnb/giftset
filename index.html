@@ -113,18 +113,20 @@
   .brand .head p{margin:0;color:var(--mute);font-size:13.5px}
   .brand .visual{border-radius:6px;overflow:hidden;margin-bottom:28px}
   .brand .visual img{width:100%;aspect-ratio:16/9;object-fit:cover}
-  .cards{display:grid;gap:34px}
+  .cards{display:grid;gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
   .card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--paper)}
-  .card .body{padding:16px 2px 0}
+  .card .body{padding:20px 20px 22px;border-top:1px solid var(--line)}
   .card h4{font-family:'Gowun Batang',serif;font-size:22px;font-weight:700;color:var(--ink);margin:0;
            padding-bottom:10px;border-bottom:1px solid var(--line)}
   .card h4 small{font-size:14px;font-weight:400;margin-left:4px}
   .card .price{font-size:21px;margin:12px 0 2px;color:var(--text)}
   .card .price small{font-size:13px;margin-left:2px}
   .card .spec{font-size:13.5px;color:var(--text);margin:0 0 8px}
-  .card .desc{font-size:13.5px;color:var(--mute);margin:0 0 16px}
+  .card .desc{font-size:13.5px;color:var(--mute);margin:0}
   .buy{display:block;width:100%;text-align:center;padding:13px;border-radius:4px;font-size:15px;
        text-decoration:none;background:var(--ink);color:#fff;border:0;font-family:inherit}
+  .buy-brand{margin-top:22px;padding:16px;font-size:16px}
   .buy[aria-disabled="true"]{background:#B8AFA6;pointer-events:none}
 
   /* 6) 한눈에 보기 */
@@ -249,7 +251,6 @@
             <p class="price">270,000<small>원</small></p>
             <p class="spec">200g × 4pack (800g)</p>
             <p class="desc">꽃처럼 퍼진 마블링이 구울수록 녹아들어 단 한 점에도 고소한 풍미가 가득합니다. 달군 팬에 구워 소금만 살짝 곁들이면 꽃등심의 진한 맛을 온전히 즐길 수 있습니다.</p>
-            <a class="buy" data-buy href="#">구매하기</a>
           </div>
         </article>
         <article class="card">
@@ -259,7 +260,6 @@
             <p class="price">250,000<small>원</small></p>
             <p class="spec">200g × 4pack (800g)</p>
             <p class="desc">씹을수록 짙어지는 육향과 한우 등심 특유의 씹는 맛을 즐길 수 있습니다. 200g씩 나누어 담아 한 팩은 구이로, 또 한 팩은 채소를 곁들인 스테이크로 즐기기 좋습니다.</p>
-            <a class="buy" data-buy href="#">구매하기</a>
           </div>
         </article>
         <article class="card">
@@ -269,10 +269,10 @@
             <p class="price">260,000<small>원</small></p>
             <p class="spec">꽃등심 · 안심 · 등심 · 양지 각 200g (800g)</p>
             <p class="desc">꽃등심의 고소함, 안심의 부드러움, 등심의 깊은 육향을 한 점씩 구워 비교해 보세요. 양지는 푹 끓여 떡국이나 뭇국으로 즐길 수 있어 명절 식탁에 잘 어울립니다.</p>
-            <a class="buy" data-buy href="#">구매하기</a>
           </div>
         </article>
       </div>
+      <a class="buy buy-brand" data-buy="hanwadam" href="#">한와담 선물세트 구매하기</a>
     </section>
 
     <!-- 5) 우다움 -->
@@ -291,7 +291,6 @@
             <p class="price">550,000<small>원</small></p>
             <p class="spec">꽃등심 900g · 안심 + 등심 1.2kg · 양지 600g</p>
             <p class="desc">고소한 꽃등심부터 안심까지, 세 가지 구이 부위에 국물용 양지를 더했습니다. 온 가족이 모이는 날, 넉넉한 식사와 국을 함께 차리기 좋은 구성입니다.</p>
-            <a class="buy" data-buy href="#">구매하기</a>
           </div>
         </article>
         <article class="card">
@@ -301,10 +300,10 @@
             <p class="price">350,000<small>원</small></p>
             <p class="spec">안심 + 등심 1.2kg · 양지 300g</p>
             <p class="desc">부드러운 안심과 등심은 구이로, 양지는 깊은 맛의 국으로 즐겨 보세요. 한우를 두루 즐기실 수 있어 부모님께 드리는 선물로도 좋습니다.</p>
-            <a class="buy" data-buy href="#">구매하기</a>
           </div>
         </article>
       </div>
+      <a class="buy buy-brand" data-buy="woodaum" href="#">우다움 선물세트 구매하기</a>
     </section>
 
     <!-- 6) 한눈에 보기 -->
@@ -357,16 +356,18 @@
   </main>
 
   <div class="sticky">
-    <a class="s-buy" data-buy href="#">구매하기</a>
+    <a class="s-buy" data-buy="all" href="#">전체 구매하기</a>
     <a class="s-tel" href="tel:02-3409-2943">전화 문의</a>
   </div>
 
-<script src="config.js?v=5"></script>
+<script src="config.js?v=6"></script>
 <script>
   // 구매 주소는 config.js 에서만 고칩니다.
+  const BUY = { hanwadam: BUY_HANWADAM || BUY_URL, woodaum: BUY_WOODAUM || BUY_URL, all: BUY_URL };
   document.querySelectorAll('[data-buy]').forEach(a => {
-    if (BUY_URL) { a.href = BUY_URL; a.target = '_blank'; a.rel = 'noopener'; }
-    else { a.textContent = '구매하기 (준비 중)'; a.setAttribute('aria-disabled', 'true'); a.removeAttribute('href'); }
+    const url = BUY[a.dataset.buy];
+    if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.textContent += ' (준비 중)'; a.setAttribute('aria-disabled', 'true'); a.removeAttribute('href'); }
   });
 
   // 브랜드 탭: 보고 있는 브랜드 표시

@@ -1,6 +1,11 @@
 /* ===== 여기만 고치면 됩니다 =====
-   BUY_URL : 구매 페이지 주소(네이버 스마트스토어). 비어 있으면 모든 '구매하기' 버튼이 '준비 중'으로 잠깁니다. */
+   BUY_URL      : '전체 구매하기'(화면 아래 고정 버튼 · 카톡 카드) 주소. LIG홈앤밀 세트 목록 주소로 바꿀 예정
+   BUY_HANWADAM : '한와담 선물세트 구매하기' 주소
+   BUY_WOODAUM  : '우다움 선물세트 구매하기' 주소
+   한와담 · 우다움 칸이 비어 있으면 BUY_URL 로 연결됩니다. BUY_URL 까지 비면 '준비 중'으로 잠깁니다. */
 var BUY_URL = 'https://smartstore.naver.com/hnmstore/products/10602231796';
+var BUY_HANWADAM = '';
+var BUY_WOODAUM = '';
 
 /* KAKAO_KEY: 선물세트 전용 카카오 앱의 JavaScript 키. 카톡 카드 맨 아래 이름은 그 앱 이름으로 나옵니다.
    그 앱의 [플랫폼 > Web] 사이트 도메인에 https://lighnm-fnb.github.io 를 꼭 등록해야 카드 버튼이 열립니다.
